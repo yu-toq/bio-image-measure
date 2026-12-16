@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+bio_measure_output/
+*.csv
+*.json
+!package.json
